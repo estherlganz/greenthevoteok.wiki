@@ -37,4 +37,4 @@ Especially in summer time, interior develop space temperatures could be become v
 
 LEDs provide an opportunity to maintain temps under control with much less energy expenditure!
 
-Find More Information: [Estherlganz](https://greenthevoteok.com/growing/grow-lights/)
+Find More Information: [https://greenthevoteok.com/growing/grow-lights/](https://greenthevoteok.com/growing/grow-lights/)
